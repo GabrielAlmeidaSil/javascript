@@ -1,2 +1,7 @@
 # javascript
- Curso de JavaScript do Curso em Vídeo
+
+Curso de JavaScript do Curso em Vídeo
+
+## Objetivo
+
+Praticar branches, commits e pull requests.
